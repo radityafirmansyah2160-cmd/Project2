@@ -1,0 +1,267 @@
+IPCONFIG /ALL 
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : radit
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller
+   Physical Address. . . . . . . . . : 74-D4-DD-7B-9F-C7
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter Ethernet 2:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : VirtualBox Host-Only Ethernet Adapter
+   Physical Address. . . . . . . . . : 0A-00-27-00-00-10
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::f059:db0e:8466:15ba%16(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 755630119
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-69-AE-60-74-D4-DD-7B-9F-C7
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-69-9E-28-9B
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : C2-BF-BE-08-65-B3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : C2-BF-BE-08-75-A3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : MediaTek Wi-Fi 6 MT7921 Wireless LAN Card
+   Physical Address. . . . . . . . . : C0-BF-BE-08-45-93
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2001:448a:706d:1a3b:d4af:e47:9c8a:5923(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2001:448a:706d:1a3b:6de9:480a:a777:86a(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::e9e0:6dbc:c2a:42b1%19(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.1.31(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Thursday, 04 December 2025 19:47:21
+   Lease Expires . . . . . . . . . . : Friday, 05 December 2025 19:47:21
+   Default Gateway . . . . . . . . . : fe80::1%19
+                                       192.168.1.1
+   DHCP Server . . . . . . . . . . . : 192.168.1.1
+   DHCPv6 IAID . . . . . . . . . . . : 264290238
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-69-AE-60-74-D4-DD-7B-9F-C7
+   DNS Servers . . . . . . . . . . . : 2001:4489:706:102::2
+                                       2001:4489:708:102::2
+                                       8.8.8.8
+                                       8.8.4.4
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+TEST PING INTTERNET 
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=715ms TTL=249
+Reply from 8.8.8.8: bytes=32 time=1298ms TTL=249
+Reply from 8.8.8.8: bytes=32 time=232ms TTL=249
+Reply from 8.8.8.8: bytes=32 time=70ms TTL=249
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 70ms, Maximum = 1298ms, Average = 578ms
+TEST PING WEBSITE 
+
+Pinging forcesafesearch.google.com [2001:4860:4802:32::78] with 32 bytes of data:
+Reply from 2001:4860:4802:32::78: time=265ms 
+Reply from 2001:4860:4802:32::78: time=106ms 
+Reply from 2001:4860:4802:32::78: time=97ms 
+Reply from 2001:4860:4802:32::78: time=351ms 
+
+Ping statistics for 2001:4860:4802:32::78:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 97ms, Maximum = 351ms, Average = 204ms
+TRACE ROUTE 
+
+Tracing route to forcesafesearch.google.com [2001:4860:4802:32::78]
+over a maximum of 30 hops:
+
+  1   125 ms     4 ms    29 ms  2001:448a:706d:1a3b:1207:1dff:fe79:10b0 
+  2     *        *        *     Request timed out.
+  3   687 ms   768 ms  1056 ms  2001:4489:706:106::1 
+  4     *        *        *     Request timed out.
+  5   124 ms     *        *     2001:4488:0:88:0:100:a190:6d 
+  6     *        *        *     Request timed out.
+  7   171 ms     *      126 ms  2404:6800:80f5::1 
+  8    85 ms     *       89 ms  2404:6800:80f5::1 
+  9     *      107 ms    82 ms  any-in-2001-4860-4802-32--78.1e100.net [2001:4860:4802:32::78] 
+
+Trace complete.
+NETSTAT -AN 
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:4343           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:4449           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:5141           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:15150          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49668          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49669          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49672          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49700          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:58995          0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:5141         127.0.0.1:54868        ESTABLISHED
+  TCP    127.0.0.1:9993         0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:15150        127.0.0.1:57336        ESTABLISHED
+  TCP    127.0.0.1:15152        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:19294        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:19443        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:46933        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:46933        127.0.0.1:50736        ESTABLISHED
+  TCP    127.0.0.1:49673        127.0.0.1:49674        ESTABLISHED
+  TCP    127.0.0.1:49674        127.0.0.1:49673        ESTABLISHED
+  TCP    127.0.0.1:49682        127.0.0.1:49683        ESTABLISHED
+  TCP    127.0.0.1:49683        127.0.0.1:49682        ESTABLISHED
+  TCP    127.0.0.1:49684        127.0.0.1:49685        ESTABLISHED
+  TCP    127.0.0.1:49685        127.0.0.1:49684        ESTABLISHED
+  TCP    127.0.0.1:49686        127.0.0.1:49687        ESTABLISHED
+  TCP    127.0.0.1:49687        127.0.0.1:49686        ESTABLISHED
+  TCP    127.0.0.1:49688        127.0.0.1:49689        ESTABLISHED
+  TCP    127.0.0.1:49689        127.0.0.1:49688        ESTABLISHED
+  TCP    127.0.0.1:49701        127.0.0.1:49702        ESTABLISHED
+  TCP    127.0.0.1:49702        127.0.0.1:49701        ESTABLISHED
+  TCP    127.0.0.1:50736        127.0.0.1:46933        ESTABLISHED
+  TCP    127.0.0.1:50738        127.0.0.1:51779        ESTABLISHED
+  TCP    127.0.0.1:51779        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:51779        127.0.0.1:50738        ESTABLISHED
+  TCP    127.0.0.1:51780        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:51781        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:51782        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:54433        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:54868        127.0.0.1:5141         ESTABLISHED
+  TCP    127.0.0.1:55169        127.0.0.1:55170        ESTABLISHED
+  TCP    127.0.0.1:55170        127.0.0.1:55169        ESTABLISHED
+  TCP    127.0.0.1:57336        127.0.0.1:15150        ESTABLISHED
+  TCP    192.168.1.31:139       0.0.0.0:0              LISTENING
+  TCP    192.168.1.31:49376     157.240.208.60:443     ESTABLISHED
+  TCP    192.168.1.31:50939     4.186.9.165:443        ESTABLISHED
+  TCP    192.168.1.31:55171     13.204.106.34:443      CLOSE_WAIT
+  TCP    192.168.1.31:56859     40.126.35.86:443       TIME_WAIT
+  TCP    192.168.1.31:56860     40.126.35.86:443       TIME_WAIT
+  TCP    192.168.1.31:56861     118.98.30.243:443      ESTABLISHED
+  TCP    192.168.1.31:56869     8.8.8.8:443            ESTABLISHED
+  TCP    192.168.1.31:56870     8.8.8.8:443            ESTABLISHED
+  TCP    192.168.1.31:56872     8.8.8.8:443            ESTABLISHED
+  TCP    192.168.1.31:56874     34.128.10.10:443       ESTABLISHED
+  TCP    192.168.1.31:56876     34.128.10.10:443       TIME_WAIT
+  TCP    192.168.1.31:57928     4.213.25.240:443       ESTABLISHED
+  TCP    192.168.1.31:62116     74.125.24.188:5228     ESTABLISHED
+  TCP    192.168.56.1:139       0.0.0.0:0              LISTENING
+  TCP    [::]:135               [::]:0                 LISTENING
+  TCP    [::]:445               [::]:0                 LISTENING
+  TCP    [::]:4343              [::]:0                 LISTENING
+  TCP    [::]:4449              [::]:0                 LISTENING
+  TCP    [::]:5141              [::]:0                 LISTENING
+  TCP    [::]:15150             [::]:0                 LISTENING
+  TCP    [::]:49664             [::]:0                 LISTENING
+  TCP    [::]:49665             [::]:0                 LISTENING
+  TCP    [::]:49668             [::]:0                 LISTENING
+  TCP    [::]:49669             [::]:0                 LISTENING
+  TCP    [::]:49672             [::]:0                 LISTENING
+  TCP    [::]:49700             [::]:0                 LISTENING
+  TCP    [::]:58995             [::]:0                 LISTENING
+  TCP    [::1]:4343             [::1]:57511            ESTABLISHED
+  TCP    [::1]:4449             [::1]:57512            ESTABLISHED
+  TCP    [::1]:5141             [::1]:57510            ESTABLISHED
+  TCP    [::1]:15150            [::1]:65265            ESTABLISHED
+  TCP    [::1]:24642            [::]:0                 LISTENING
+  TCP    [::1]:49675            [::]:0                 LISTENING
+  TCP    [::1]:57510            [::1]:5141             ESTABLISHED
+  TCP    [::1]:57511            [::1]:4343             ESTABLISHED
+  TCP    [::1]:57512            [::1]:4449             ESTABLISHED
+  TCP    [::1]:65265            [::1]:15150            ESTABLISHED
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56857  [2404:6800:4003:c01::8a]:443  ESTABLISHED
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56862  [2603:1046:c01:2005::2]:443  ESTABLISHED
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56863  [2620:1ec:bdf::59]:443  CLOSE_WAIT
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56865  [2001:4860:4860::8844]:443  TIME_WAIT
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56867  [2001:4860:4860::8844]:443  TIME_WAIT
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56868  [2001:4860:4860::8844]:443  TIME_WAIT
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56873  [2600:1900:4250:b::200a]:443  TIME_WAIT
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:56875  [2600:1900:4250:b::200a]:443  ESTABLISHED
+  TCP    [2001:448a:706d:1a3b:6de9:480a:a777:86a]:60682  [2404:6800:4003:c01::8a]:443  ESTABLISHED
+  UDP    0.0.0.0:500            *:*                    
+  UDP    0.0.0.0:4500           *:*                    
+  UDP    0.0.0.0:5050           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5355           *:*                    
+  UDP    0.0.0.0:51558          0.0.136.68:443         
+  UDP    0.0.0.0:52237          0.0.0.94:443           
+  UDP    0.0.0.0:56376          *:*                    
+  UDP    0.0.0.0:57060          0.0.0.94:443           
+  UDP    0.0.0.0:57184          0.0.0.104:443          
+  UDP    0.0.0.0:60630          0.0.0.91:443           
+  UDP    127.0.0.1:1900         *:*                    
+  UDP    127.0.0.1:53440        *:*                    
+  UDP    127.0.0.1:57480        127.0.0.1:57480        
+  UDP    192.168.1.31:137       *:*                    
+  UDP    192.168.1.31:138       *:*                    
+  UDP    192.168.1.31:1900      *:*                    
+  UDP    192.168.1.31:53439     *:*                    
+  UDP    192.168.56.1:137       *:*                    
+  UDP    192.168.56.1:138       *:*                    
+  UDP    192.168.56.1:1900      *:*                    
+  UDP    192.168.56.1:53438     *:*                    
+  UDP    [::]:500               *:*                    
+  UDP    [::]:4500              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5355              *:*                    
+  UDP    [::]:51558             [2001:4860:4860::8844]:443  
+  UDP    [::]:52237             [2404:6800:4003:c0f::5e]:443  
+  UDP    [::]:56376             *:*                    
+  UDP    [::]:57060             [2404:6800:4003:c01::5e]:443  
+  UDP    [::]:57184             [2404:6800:4003:c05::68]:443  
+  UDP    [::]:60630             [2404:6800:4003:c1a::5b]:443  
+  UDP    [::1]:1900             *:*                    
+  UDP    [::1]:53437            *:*                    
+  UDP    [fe80::e9e0:6dbc:c2a:42b1%19]:1900  *:*                    
+  UDP    [fe80::e9e0:6dbc:c2a:42b1%19]:53436  *:*                    
+  UDP    [fe80::f059:db0e:8466:15ba%16]:1900  *:*                    
+  UDP    [fe80::f059:db0e:8466:15ba%16]:53435  *:*                    
